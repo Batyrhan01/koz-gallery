@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="ru" data-type="place" data-radius="soft" data-buttons="block" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>KÖZ Gallery: фотостудия на Улы Дала в Астане</title>
+<meta name="description" content="Аренда всей студии за 20 000 ₸ в час: циклорама, статуи, будуар, ванна у окна, пианино и гримёрка. Проспект Улы Дала, 41/3, каждый день с 10:00 до 22:00.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="KÖZ Gallery: фотостудия на Улы Дала, 41/3">
+<meta property="og:description" content="Вся студия за 20 000 ₸ в час, шесть зон для съёмки, онлайн-бронь. Каждый день с 10:00 до 22:00.">
+<meta property="og:image" content="https://batyrhan01.github.io/koz-gallery/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://batyrhan01.github.io/koz-gallery/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#f2efea">
+<meta name="site-kind" content="other">
+<meta name="page-type" content="place">
+<meta name="page-kind" content="place">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/backgrounds/backgrounds.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<link rel="stylesheet" href="assets/icons/icon.css">
+<style>
+:root {
+  --p-bg: #f2efea; --p-surface: #e7e1d8; --p-ink: #1c1916; --p-muted: #4a433d;
+  --p-accent: #7a1f2b; --p-accent-ink: #f2efea; --p-action: #7a1f2b; --p-action-ink: #f2efea;
+  --p-inv-bg: #1c1916; --p-inv-surface: #282522; --p-inv-ink: #f2efea; --p-inv-muted: #999591;
+  --p-inv-accent: #f2efea; --p-inv-accent-ink: #1c1916; --p-inv-action: #f2efea; --p-inv-action-ink: #1c1916;
+  --font-display: "Geist", system-ui, sans-serif;
+  --font-text: "Geist", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: -0.035em;
+}
+</style>
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script src="assets/backgrounds/backgrounds.js"></script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/moments/moments.js">
+<link rel="modulepreload" href="assets/moments/lib.js">
+<link rel="modulepreload" href="assets/moments/picture-develops/moment.js">
+<style>
+.koz { display: inline-flex; align-items: center; gap: 10px; line-height: 1; white-space: nowrap; }
+.koz svg { width: 40px; height: 32px; flex: none; }
+.koz__name { font: 500 15px/1 var(--font-display); letter-spacing: .08em; }
+.develop { margin: 0; overflow: hidden; height: 100%; min-height: 600px; }
+.develop > img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.rows .rows__name small { display: block; font-weight: 400; color: var(--muted); font-size: 16px; line-height: 24px; }
+.offer .rows { margin-top: 24px; }
+.inc { margin-top: 28px; }
+.inc h3 { font: 500 13px/1.4 var(--font-text); letter-spacing: .04em; text-transform: uppercase; margin-bottom: 8px; }
+.inc p { font-size: 16px; line-height: 24px; }
+.inc p + p { margin-top: 6px; }
+.zone { display: flex; flex-direction: column; gap: 10px; color: inherit; text-decoration: none; }
+.zone .pic { aspect-ratio: 5 / 2; overflow: hidden; }
+.zone .pic img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .5s cubic-bezier(.2,.7,.2,1); }
+.zone:hover .pic img { transform: scale(1.03); }
+.zones { row-gap: 24px; margin-top: 32px; }
+.kind { display: flex; flex-direction: column; gap: 12px; }
+.kind .pic { aspect-ratio: 16 / 9; overflow: hidden; }
+.kind .pic img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.kind .pic + * { padding-top: 12px; border-top: 1px solid var(--line); }
+.kind h3 { font: 500 20px/28px var(--font-text); }
+.kinds { margin-top: 40px; }
+.revs { margin-top: 20px; display: grid; gap: 16px; }
+.revs blockquote { margin: 0; }
+.revs blockquote p { font-size: 16px; line-height: 24px; }
+.revs footer { margin-top: 4px; color: var(--muted); font-size: 14px; }
+.book__form { background: var(--p-surface); padding: 24px 32px; margin-top: 20px; }
+.book__form .two { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.book__form .field { margin-bottom: 10px; }
+.book__form input, .book__form select { width: 100%; background: #fff; }
+.book .pl-photo img { height: 100%; }
+.close__word { line-height: 1.12 !important; padding-top: .08em; }
+@media (max-width: 1023px) { .develop { min-height: 0; aspect-ratio: 4 / 5; height: auto; } }
+@media (max-width: 639px) { .book__form { padding: 24px; } .book__form .two { grid-template-columns: 1fr; gap: 0; } .close__word { font-size: clamp(44px, 14vw, 80px) !important; } .koz__name { font-size: 14px; } }
+</style>
+</head>
+<body>
+<!-- kind: place · palette: brand (штукатурка #f2efea, чёрный логотипа #1c1916, бордовый бархат #7a1f2b) · type: Geist (--force, кириллица)
+     nav-cards · footer-columns · rhythm space · buttons block · mark: свой логотип · offer tall-small · place trio · type moment name · rooms row
+     moment: picture-develops (#cena) -->
+<header class="nav">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">К содержанию</a>
+    <a class="nav__logo koz" href="#top" aria-label="KÖZ Gallery, наверх">
+      <svg viewBox="0 0 64 50" aria-hidden="true"><path d="M3 25 C12 11 24 5 38 5 A20 20 0 1 1 38 45 C24 45 12 39 3 25 Z" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"/><path d="M39.5 25.0 L39.7 25.4 L39.8 26.0 L39.7 26.6 L39.4 27.1 L38.9 27.7 L38.2 28.1 L37.4 28.3 L36.5 28.3 L35.6 28.0 L34.7 27.5 L33.9 26.7 L33.4 25.7 L33.1 24.5 L33.2 23.2 L33.5 21.9 L34.3 20.7 L35.3 19.7 L36.7 18.9 L38.2 18.5 L39.9 18.5 L41.6 19.0 L43.2 19.9 L44.5 21.2 L45.5 22.8 L46.1 24.7 L46.1 26.8 L45.7 28.9 L44.7 30.8 L43.2 32.5 L41.2 33.8 L39.0 34.6 L36.6 34.8 L34.1 34.4 L31.7 33.3 L29.7 31.7 L28.0 29.5 L27.0 26.9 L26.6 24.1 L26.9 21.2 L27.9 18.5 L29.7 16.0 L32.0 14.0 L34.9 12.6 L38.1 12.0 L41.4 12.1 L44.6 13.1 L47.5 14.9" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span class="koz__name">KÖZ GALLERY</span>
+    </a>
+    <nav class="nav__links" aria-label="Разделы">
+      <div class="nav__item">
+        <a class="nav__link" href="#zony">Зоны <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="nav__menu">
+          <div class="wrap grid">
+            <a class="menu-card span-4" href="#zony">
+              <div class="panel"><img class="frame__img" src="img/zal-statui.webp" alt="Гипсовые статуи и мольберт у окна с жалюзи" loading="lazy"></div>
+              <span class="t-card">Статуи и гипс</span>
+              <span class="t-small muted">Бюсты, колонны, мольберт</span>
+            </a>
+            <a class="menu-card span-4" href="#zony">
+              <div class="panel"><img class="frame__img" src="img/zal-buduar.webp" alt="Бордовая комната с лепниной, бархатной шторой и кушеткой" loading="lazy"></div>
+              <span class="t-card">Будуар</span>
+              <span class="t-small muted">Бархат, лепнина, кушетка</span>
+            </a>
+            <a class="menu-card span-4" href="#cena">
+              <div class="panel"><img class="frame__img" src="img/fon-ohra.webp" alt="Расписной холст охристого цвета" loading="lazy"></div>
+              <span class="t-card">Свет и реквизит</span>
+              <span class="t-small muted">Aputure, Godox, дым, JBL</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="nav__item"><a class="nav__link" href="#cena">Цена</a></div>
+      <div class="nav__item"><a class="nav__link" href="#sobytiya">Дни рождения</a></div>
+      <div class="nav__item"><a class="nav__link" href="#visit">Как найти</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="https://appevent.ru/w/5825" target="_blank" rel="noopener">Забронировать время</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Меню">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero hero--place" data-enter aria-labelledby="hero-h">
+    <img class="hero__bg" data-phone-fill src="img/hero.webp" width="1600" height="1067" alt="Белый зал KÖZ Gallery: циклорама, белые шторы, софтбоксы и деревянный стул у стены из досок" style="--ly-pos: 50% 50%" fetchpriority="high" data-source="client" data-subject="зал студии">
+    <div class="wrap"><div class="hero-text">
+      <div class="hero__text">
+        <h1 id="hero-h">Фотостудия на Улы Дала в Астане</h1>
+        <p class="hero__lead">Вся студия за 20 000 ₸ в час. Открыто каждый день с 10:00 до 22:00.</p>
+        <div class="btn-row"><a class="btn btn--primary" href="https://appevent.ru/w/5825" target="_blank" rel="noopener">Забронировать время</a></div>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="section" id="visit" style="--hm: 2" data-place="visit" aria-labelledby="visit-h">
+    <div class="wrap">
+      <div class="section-head"><h2 id="visit-h">Как найти студию</h2></div>
+      <div class="grid grid--top" style="margin-top:24px">
+        <div class="visit visit--card span-6">
+          <div class="visit__head"><p class="t-label muted">Улы Дала, Есильский район</p><p class="t-small" data-open-now></p></div>
+          <div class="visit__cols">
+            <div class="visit__col stack-4">
+              <address class="visit__address">Проспект Улы Дала, 41/3, офис 17</address>
+              <p><a class="link" href="tel:+77015241177">+7 701 524-11-77</a></p>
+              <a class="link" href="https://2gis.kz/astana/firm/70000001054709651" target="_blank" rel="noopener">Открыть в 2ГИС</a>
+            </div>
+            <div class="visit__col">
+              <dl class="hours" data-tz="Asia/Almaty"><dt>Пн–Вс</dt><dd>10:00–22:00</dd><dt>Ночью</dt><dd>по договорённости</dd></dl>
+            </div>
+          </div>
+          <ul class="visit__rows">
+            <li><span>Ориентир</span><span>Рядом Astana Ballet, вход возле bie Grocery Bar</span></li>
+            <li><span>2ГИС</span><span>4,9 из 5, 436 оценок</span></li>
+          </ul>
+          <div class="revs">
+            <blockquote><p>Залов много, и все разные. Менеджер опоздал, мы постояли у двери, но студия добавила нам времени.</p><footer>Текті Уберәйел, 10.11.2026, пересказ отзыва</footer></blockquote>
+            <blockquote><p>Удобная гримёрка, высокие потолки, лестница, статуи и разный свет. Есть кофе и вода.</p><footer>Janna Aubakirova, 24.09.2025, пересказ отзыва</footer></blockquote>
+          </div>
+        </div>
+        <figure class="pl-photo span-6 start-7" style="--pl-r: 1.3333"><img src="img/vhod.webp" width="1200" height="900" alt="Фасад дома на Улы Дала с вывеской KÖZ Gallery над стеклянным входом" loading="lazy" data-source="client" data-subject="вход"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="zony" aria-labelledby="zony-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="zony-h">Шесть зон в одной аренде</h2>
+        <p>Бронь идёт на всю студию, за час можно снять в нескольких зонах.</p>
+      </div>
+      <div class="grid zones">
+        <a class="zone span-4" href="#bron">
+          <div class="pic"><img src="img/zal-ciklorama.webp" width="800" height="400" alt="Белая циклорама под рядом трековых ламп" loading="lazy"></div>
+          <h3 class="t-card">Белый зал с циклорамой</h3>
+          <p>Циклорама, белые и тёмные шторы, стойки света.</p>
+        </a>
+        <a class="zone span-4" href="#bron">
+          <div class="pic"><img src="img/zal-statui.webp" width="800" height="400" alt="Гипсовые статуи, бюсты на колоннах и мольберт у окна" loading="lazy"></div>
+          <h3 class="t-card">Статуи и гипс</h3>
+          <p>Бюсты, колонны, мольберт, стены под старую штукатурку.</p>
+        </a>
+        <a class="zone span-4" href="#bron">
+          <div class="pic"><img src="img/zal-buduar.webp" width="800" height="400" alt="Бордовая комната с лепниной, кушеткой и бархатной шторой" loading="lazy"></div>
+          <h3 class="t-card">Будуар</h3>
+          <p>Бордовые стены с лепниной, бархат, кушетка и люстра.</p>
+        </a>
+        <a class="zone span-4" href="#bron">
+          <div class="pic"><img src="img/zal-vanna.webp" width="800" height="400" alt="Ванна на ножках у большого окна, рядом лестница и колонна" loading="lazy"></div>
+          <h3 class="t-card">Ванна у окна</h3>
+          <p>Ванна на ножках у большого окна с дневным светом.</p>
+        </a>
+        <a class="zone span-4" href="#bron">
+          <div class="pic"><img src="img/zal-pianino.webp" width="800" height="400" alt="Пианино и стул у кирпичной стены в сухоцветах" loading="lazy"></div>
+          <h3 class="t-card">Пианино у кирпичной стены</h3>
+          <p>Пианино, сухоцветы и старая оконная рама.</p>
+        </a>
+        <a class="zone span-4" href="#bron">
+          <div class="pic"><img src="img/zal-grimerka.webp" width="800" height="400" alt="Гримёрка: зеркало с лампами, стол и афиши на красной стене" loading="lazy"></div>
+          <h3 class="t-card">Гримёрка</h3>
+          <p>Зеркало с лампами, стол на двоих, афиши старого кино.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="cena" style="--hm: 2" aria-labelledby="cena-h">
+    <div class="wrap grid grid--top">
+      <div class="offer span-6">
+        <h2 id="cena-h">20 000 ₸ за час всей студии</h2>
+        <ul class="rows">
+          <li><span class="rows__name">Предоплата<small>в течение суток после брони</small></span><span class="rows__value">10 000 ₸</span></li>
+          <li><span class="rows__name">Минимум<small>из часа 55 минут на съёмку</small></span><span class="rows__value">1 час</span></li>
+          <li><span class="rows__name">Перенос или отмена<small>в выходные за 72 часа</small></span><span class="rows__value">за 48 ч</span></li>
+          <li><span class="rows__name">До 10:00 и ночью<small>по договорённости с администратором</small></span><span class="rows__value">можно</span></li>
+        </ul>
+        <div class="inc">
+          <h3>Входит в аренду</h3>
+          <p>Свет: Aputure Nova P300c и LS C120D II, Godox UL150, три вспышки Godox DP1000III, софтбоксы и стрипбоксы.</p>
+          <p>Ещё: генератор дыма, вентилятор, отпариватель, колонка JBL, стулья, кресла, диско-шар, сухоцветы.</p>
+          <p>Что свободно на вашу дату, скажет администратор. В студии сменная обувь.</p>
+        </div>
+      </div>
+      <figure class="develop span-6 start-7" data-moment="picture-develops"><img src="img/tall-mramor.webp" width="960" height="1200" alt="Зал с мраморной стеной, гипсовой статуей на постаменте и окном" loading="lazy"></figure>
+    </div>
+  </section>
+
+  <section class="section" id="sobytiya" style="--hm: 2" aria-labelledby="sobytiya-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="sobytiya-h">Дни рождения и вечера</h2>
+        <p>Студию закрывают под ваш праздник. Состав и цену присылают в WhatsApp.</p>
+      </div>
+      <div class="grid kinds">
+        <article class="kind span-6">
+          <div class="pic"><img src="img/stol.webp" width="900" height="675" alt="Накрытый стол с зелёными стульями в зале с кирпичной стеной" loading="lazy"></div>
+          <div>
+            <p class="t-label">Дни рождения</p>
+            <h3>Четыре часа в студии</h3>
+            <p>Фотосессия на час, фуршет, кино или мастер-класс по рисованию, до 10 гостей.</p>
+            <!-- Пакеты из сторис (30 недель назад): Birthday party 200 000 ₸; Art birthday от 250 000 ₸; Birthday premium 320 000 ₸. Поставить после подтверждения студии. -->
+            <p style="margin-top:12px"><a class="link" href="https://wa.me/77015293329?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D1%82%D0%BC%D0%B5%D1%82%D0%B8%D1%82%D1%8C%20%D0%B4%D0%B5%D0%BD%D1%8C%20%D1%80%D0%BE%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F%20%D0%B2%20K%C3%96Z%20Gallery.%20%D0%94%D0%B0%D1%82%D0%B0%3A%20%2C%20%D0%B3%D0%BE%D1%81%D1%82%D0%B5%D0%B9%3A%20.%20%D0%9A%D0%B0%D0%BA%D0%B8%D0%B5%20%D0%BF%D0%B0%D0%BA%D0%B5%D1%82%D1%8B%20%D0%B5%D1%81%D1%82%D1%8C%20%D1%81%D0%B5%D0%B9%D1%87%D0%B0%D1%81%3F" target="_blank" rel="noopener">Спросить про день рождения</a></p>
+          </div>
+        </article>
+        <article class="kind span-6">
+          <div class="pic"><img src="img/kofeinya.webp" width="900" height="675" alt="Стойка у панорамного окна с высокими стульями и лампами" loading="lazy"></div>
+          <div>
+            <p class="t-label">Мероприятия</p>
+            <h3>Бранчи, фуршеты, вечера</h3>
+            <p>Цена зависит от числа гостей, времени и нужной техники.</p>
+            <p style="margin-top:12px"><a class="link" href="https://wa.me/77015293329?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%81%D1%82%D0%B8%20%D0%BC%D0%B5%D1%80%D0%BE%D0%BF%D1%80%D0%B8%D1%8F%D1%82%D0%B8%D0%B5%20%D0%B2%20K%C3%96Z%20Gallery.%20%D0%94%D0%B0%D1%82%D0%B0%3A%20%2C%20%D0%B3%D0%BE%D1%81%D1%82%D0%B5%D0%B9%3A%20%2C%20%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%82%3A%20." target="_blank" rel="noopener">Обсудить мероприятие</a></p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="bron" style="--hm: 2" aria-labelledby="bron-h">
+    <div class="wrap grid grid--top book">
+      <div class="span-6">
+        <div class="section-head">
+          <h2 id="bron-h">Бронь через WhatsApp</h2>
+          <p>Откроется WhatsApp с готовым текстом. Бронь подтверждается после предоплаты 10 000 ₸.</p>
+        </div>
+        <form class="book__form" id="wa-form" action="https://wa.me/77015293329" method="get" target="_blank">
+          <div class="two">
+            <div class="field"><label for="f-date">Дата</label><input id="f-date" name="d" type="text" autocomplete="off" placeholder="например, 6 декабря"></div>
+            <div class="field"><label for="f-time">Время</label><input id="f-time" name="t" type="text" autocomplete="off" placeholder="например, 14:00"></div>
+          </div>
+          <div class="two">
+            <div class="field"><label for="f-hours">Сколько часов</label><select id="f-hours" name="h"><option>1 час</option><option>2 часа</option><option>3 часа</option><option>4 часа и больше</option></select></div>
+            <div class="field"><label for="f-people">Сколько человек</label><input id="f-people" name="p" type="text" inputmode="numeric" autocomplete="off"></div>
+          </div>
+          <div class="field"><label for="f-what">Что снимаете</label><input id="f-what" name="w" type="text" autocomplete="off" placeholder="портрет, свадьба, контент, подкаст"></div>
+          <input type="hidden" name="text" value="Здравствуйте! Хочу забронировать KÖZ Gallery.">
+          <div class="btn-row"><button class="btn btn--primary" type="submit">Отправить в WhatsApp</button></div>
+        </form>
+      </div>
+      <figure class="pl-photo span-6 start-7" style="--pl-r: 1"><img src="img/krasnaya-stena.webp" width="800" height="1000" alt="Красная стена с деревянными панелями и афишей фильма «Жижи»" loading="lazy"></figure>
+    </div>
+  </section>
+</main>
+
+<footer class="footer closing" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--word">
+      <div class="section-head--split">
+        <div><h2 id="close-h">Выберите свободный час</h2><p class="t-lead">20 000 ₸ за час, предоплата 10 000 ₸.</p></div>
+        <a class="btn btn--primary" href="https://appevent.ru/w/5825" target="_blank" rel="noopener">Забронировать время<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+      </div>
+      <p class="close__word" aria-hidden="true">KÖZ Gallery</p>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-4 stack-4">
+          <p class="footer__lede">Öner Hub, пространство для творчества. Проспект Улы Дала, 41/3, офис 17.</p>
+        </div>
+        <div class="span-2 footer__col"><h3>Студия</h3><ul><li><a href="#zony">Зоны</a></li><li><a href="#cena">Цена</a></li><li><a href="#bron">Бронь</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>События</h3><ul><li><a href="#sobytiya">Дни рождения</a></li><li><a href="#visit">Как найти</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Связь</h3><ul><li><a href="tel:+77015241177">Позвонить</a></li><li><a href="https://wa.me/77015293329?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%92%D0%BE%D0%BF%D1%80%D0%BE%D1%81%20%D0%BF%D0%BE%20%D0%B0%D1%80%D0%B5%D0%BD%D0%B4%D0%B5%20K%C3%96Z%20Gallery." target="_blank" rel="noopener">WhatsApp</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Соцсети</h3><ul><li><a href="https://www.instagram.com/koz.gallery/" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.tiktok.com/@koz.gallery.ast" target="_blank" rel="noopener">TikTok</a></li></ul></div>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; 2026 KÖZ Gallery</span>
+        <span class="credits">Фото: карточка студии в 2ГИС и сторис Instagram</span>
+      </div>
+    </div>
+  </div>
+</footer>
+<nav class="actionbar" aria-label="Быстрые действия">
+  <a class="btn btn--secondary" href="tel:+77015241177">Позвонить</a>
+  <a class="btn btn--primary" href="https://appevent.ru/w/5825" target="_blank" rel="noopener">Забронировать время</a>
+</nav>
+<script>
+document.getElementById('wa-form').addEventListener('submit', function (e) {
+  e.preventDefault();
+  var f = this, v = function (n) { return (f.elements[n].value || '').trim(); };
+  var lines = ['Здравствуйте! Хочу забронировать KÖZ Gallery.'];
+  if (v('d')) lines.push('Дата: ' + v('d'));
+  if (v('t')) lines.push('Время: ' + v('t'));
+  lines.push('Часов: ' + v('h'));
+  if (v('p')) lines.push('Человек: ' + v('p'));
+  if (v('w')) lines.push('Съёмка: ' + v('w'));
+  window.open('https://wa.me/77015293329?text=' + encodeURIComponent(lines.join('\n')), '_blank', 'noopener');
+});
+</script>
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
+</body>
+</html>
