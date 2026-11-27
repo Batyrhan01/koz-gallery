@@ -75,25 +75,24 @@
 .book__form .field { margin-bottom: 10px; }
 .book__form input, .book__form select { width: 100%; background: #fff; }
 .book .pl-photo img { height: 100%; }
-.footer--dark { background: #0d0c0b; }
 .cf { display: flex; flex-direction: column; align-items: center; --cf-card: clamp(150px, 21vw, 280px); }
 .cf__stage { position: relative; width: 100vw; margin-inline: calc(50% - 50vw); }
-.cf__frame { overflow: hidden; padding: 32px 0; outline: none; cursor: grab; touch-action: pan-y; perspective: calc(var(--cf-card) * 3); }
+.cf__frame { overflow: hidden; padding: 56px 0 64px; margin-block: -24px; outline: none; cursor: grab; touch-action: pan-y; perspective: calc(var(--cf-card) * 3); }
 .cf__frame:active { cursor: grabbing; }
-.cf__frame:focus-visible { box-shadow: inset 0 0 0 2px #f2efea; }
+.cf__frame:focus-visible { box-shadow: inset 0 0 0 2px #1c1916; }
 .cf__track { position: relative; height: var(--cf-card); transform-style: preserve-3d; user-select: none; }
-.cf__card { position: absolute; left: 50%; top: 0; width: var(--cf-card); aspect-ratio: 1; overflow: hidden; border-radius: 16px; background: #282522; box-shadow: 0 18px 40px rgba(0,0,0,.5); will-change: transform; transform: translateX(-50%); }
+.cf__card { position: absolute; left: 50%; top: 0; width: var(--cf-card); aspect-ratio: 1; overflow: hidden; border-radius: 16px; background: #e7e1d8; box-shadow: 0 10px 22px rgba(28,25,22,.16); will-change: transform; transform: translateX(-50%); }
 .cf__card img { display: block; width: 100%; height: 100%; object-fit: cover; pointer-events: none; }
-.cf__nav { position: absolute; top: 50%; z-index: 200; width: 44px; height: 44px; display: grid; place-items: center; transform: translateY(-50%); border: 0; border-radius: 50%; background: rgba(242,239,234,.14); color: #f2efea; cursor: pointer; transition: background .2s; }
-.cf__nav:hover { background: rgba(242,239,234,.28); }
+.cf__nav { position: absolute; top: 50%; z-index: 200; width: 44px; height: 44px; display: grid; place-items: center; transform: translateY(-50%); border: 0; border-radius: 50%; background: rgba(28,25,22,.08); color: #1c1916; cursor: pointer; transition: background .2s; }
+.cf__nav:hover { background: rgba(28,25,22,.16); }
 .cf__nav svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .cf__nav--prev { left: max(16px, calc(50vw - 600px)); } .cf__nav--next { right: max(16px, calc(50vw - 600px)); }
 .cf__cap { display: flex; flex-direction: column; align-items: center; text-align: center; margin-top: 4px; }
-.cf__title { font: 500 20px/28px var(--font-display); letter-spacing: -.01em; color: #f2efea; }
-.cf__sub { margin-top: 4px; font-size: 15px; color: #b9b3ab; }
+.cf__title { font: 500 20px/28px var(--font-display); letter-spacing: -.01em; color: #1c1916; }
+.cf__sub { margin-top: 4px; font-size: 15px; color: #4a433d; }
 .cf__meta { width: min(100%, 280px); margin: 28px 0 0; font-size: 15px; }
 .cf__meta div { display: flex; justify-content: space-between; gap: 16px; padding: 6px 0; }
-.cf__meta dt { color: #b9b3ab; } .cf__meta dd { margin: 0; font-weight: 500; color: #f2efea; }
+.cf__meta dt { color: #4a433d; } .cf__meta dd { margin: 0; font-weight: 500; color: #1c1916; }
 .cf__btn { margin-top: 24px; }
 @media (max-width: 639px) { .cf { --cf-card: 58vw; } .cf__nav { display: none; } }
 @media (max-width: 1023px) { .develop { min-height: 0; aspect-ratio: 4 / 5; height: auto; } }
@@ -307,26 +306,26 @@
   </section>
 </main>
 
-<footer class="footer closing footer--dark ground-inverse" id="contact" aria-labelledby="close-h">
+<footer class="footer closing" id="contact" aria-labelledby="close-h">
   <div class="wrap">
     <div class="closing__cta cf" role="region" aria-roledescription="carousel" aria-label="Фото залов KÖZ Gallery">
       <div class="cf__stage">
         <div class="cf__frame" tabindex="0" aria-label="Листайте стрелками или перетаскивайте">
           <div class="cf__track">
             <div class="cf__card"><img src="img/cf/zal.webp" width="560" height="560" alt="Белый зал с циклорамой и софтбоксами" draggable="false"></div>
-            <div class="cf__card"><img src="img/cf/statui.webp" width="560" height="560" alt="Гипсовые статуи и мольберт у окна" draggable="false" loading="lazy"></div>
-            <div class="cf__card"><img src="img/cf/buduar.webp" width="560" height="560" alt="Будуар с бархатной шторой и кушеткой" draggable="false" loading="lazy"></div>
-            <div class="cf__card"><img src="img/cf/grimerka.webp" width="560" height="560" alt="Гримёрка с зеркалом в лампах" draggable="false" loading="lazy"></div>
-            <div class="cf__card"><img src="img/cf/pianino.webp" width="560" height="560" alt="Пианино у кирпичной стены в сухоцветах" draggable="false" loading="lazy"></div>
-            <div class="cf__card"><img src="img/cf/vanna.webp" width="560" height="560" alt="Ванна на ножках у окна" draggable="false" loading="lazy"></div>
-            <div class="cf__card"><img src="img/cf/lyustra.webp" width="560" height="560" alt="Бордовая стена с лепниной под люстрой" draggable="false" loading="lazy"></div>
-            <div class="cf__card"><img src="img/cf/mramor.webp" width="560" height="560" alt="Мраморная стена и гипсовая статуя" draggable="false" loading="lazy"></div>
-            <div class="cf__card"><img src="img/cf/okno.webp" width="560" height="560" alt="Стойка у панорамного окна с лампами" draggable="false" loading="lazy"></div>
-            <div class="cf__card"><img src="img/cf/pianino-derevo.webp" width="560" height="560" alt="Пианино у стены из тёмного дерева" draggable="false" loading="lazy"></div>
-            <div class="cf__card"><img src="img/cf/gips.webp" width="560" height="560" alt="Гипсовые бюсты и глиняные кувшины" draggable="false" loading="lazy"></div>
-            <div class="cf__card"><img src="img/cf/rozovaya.webp" width="560" height="560" alt="Розовая стена с картинами в золотых рамах" draggable="false" loading="lazy"></div>
-            <div class="cf__card"><img src="img/cf/ciklorama.webp" width="560" height="560" alt="Циклорама под трековыми лампами" draggable="false" loading="lazy"></div>
-            <div class="cf__card"><img src="img/cf/dver.webp" width="560" height="560" alt="Проход между залами со статуей на колонне" draggable="false" loading="lazy"></div>
+            <div class="cf__card"><img src="img/cf/statui.webp" width="560" height="560" alt="Гипсовые статуи и мольберт у окна" draggable="false"></div>
+            <div class="cf__card"><img src="img/cf/buduar.webp" width="560" height="560" alt="Будуар с бархатной шторой и кушеткой" draggable="false"></div>
+            <div class="cf__card"><img src="img/cf/grimerka.webp" width="560" height="560" alt="Гримёрка с зеркалом в лампах" draggable="false"></div>
+            <div class="cf__card"><img src="img/cf/pianino.webp" width="560" height="560" alt="Пианино у кирпичной стены в сухоцветах" draggable="false"></div>
+            <div class="cf__card"><img src="img/cf/vanna.webp" width="560" height="560" alt="Ванна на ножках у окна" draggable="false"></div>
+            <div class="cf__card"><img src="img/cf/lyustra.webp" width="560" height="560" alt="Бордовая стена с лепниной под люстрой" draggable="false"></div>
+            <div class="cf__card"><img src="img/cf/mramor.webp" width="560" height="560" alt="Мраморная стена и гипсовая статуя" draggable="false"></div>
+            <div class="cf__card"><img src="img/cf/okno.webp" width="560" height="560" alt="Стойка у панорамного окна с лампами" draggable="false"></div>
+            <div class="cf__card"><img src="img/cf/pianino-derevo.webp" width="560" height="560" alt="Пианино у стены из тёмного дерева" draggable="false"></div>
+            <div class="cf__card"><img src="img/cf/gips.webp" width="560" height="560" alt="Гипсовые бюсты и глиняные кувшины" draggable="false"></div>
+            <div class="cf__card"><img src="img/cf/rozovaya.webp" width="560" height="560" alt="Розовая стена с картинами в золотых рамах" draggable="false"></div>
+            <div class="cf__card"><img src="img/cf/ciklorama.webp" width="560" height="560" alt="Циклорама под трековыми лампами" draggable="false"></div>
+            <div class="cf__card"><img src="img/cf/dver.webp" width="560" height="560" alt="Проход между залами со статуей на колонне" draggable="false"></div>
           </div>
         </div>
         <button class="cf__nav cf__nav--prev" type="button" aria-label="Предыдущее фото"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
